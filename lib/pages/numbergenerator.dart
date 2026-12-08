@@ -155,7 +155,7 @@ class _MyWidgetState extends State<numbergenerator> {
               "Correct: $correct",
               style: TextStyle(
                 fontSize: 22,
-                color: Colors.white,
+                color: Colors.yellow,
               ),
             ),
 
@@ -163,7 +163,7 @@ class _MyWidgetState extends State<numbergenerator> {
               "Incorrect: $incorrect",
               style: TextStyle(
                 fontSize: 22,
-                color: Colors.white,
+                color: Colors.yellow,
               ),
             ),
 
